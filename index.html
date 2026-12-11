@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agente de Campo PT-BR — Checklist que não inventa</title><style>body{font-family:Arial;background:#111;color:#fff;max-width:700px;margin:auto;padding:20px}h1{color:#c9a227}label{display:block;margin:10px 0}input,textarea,select{width:100%;padding:10px;font-size:16px}button{padding:14px 20px;background:#c9a227;border:none;border-radius:8px;font-size:18px;cursor:pointer;margin-top:10px}#r{font-size:22px;margin:20px 0;padding:15px;border-radius:8px}</style></head><body>
+<h1>Agente de Campo PT-BR</h1><p><strong>A regra:</strong> evidência antes de conclusão. Sem prova, não é resolvido.</p>
+<label>Cliente / endereço<input id="c" placeholder="Ex: Maria — Parque Verde, Belém"></label>
+<label>Problema relatado<textarea id="p" placeholder="Ex: computador não liga"></textarea></label>
+<label><input type="checkbox" class="e"> Vi o problema com meus próprios olhos / foto</label>
+<label><input type="checkbox" class="e"> Testei depois do conserto</label>
+<label><input type="checkbox" class="e"> Cliente confirmou que voltou a funcionar</label>
+<button onclick="ver()">Ver resultado</button>
+<div id="r"></div>
+<script>function ver(){ const n=document.querySelectorAll('.e:checked').length; const r=document.getElementById('r'); if(n===3){r.style.background='#1a5c1a';r.innerText='✅ RESOLVIDO — com prova: visto, testado e confirmado.';} else if(n===0){r.style.background='#5c1a1a';r.innerText='⛔ PENDENTE — nenhuma evidência. Não marca resolvido.';} else {r.style.background='#5c4a1a';r.innerText='⚠️ EM ANDAMENTO — '+n+'/3 evidências. Falta prova.';} }</script>
+<p>Franklin Almeida — Técnico de campo FindUP / NetSupport — Belém — WhatsApp +55 91 98430-7299 — @franklinbjj01</p>
+</body></html>
